@@ -1,0 +1,7 @@
+.env
+node_modules/
+downloads/
+temp/
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+{
+  "name": "blotato-mcp-social-manager",
+  "version": "1.0.0",
+  "description": "Repurpose YouTube videos to social media using Blotato API",
+  "main": "repurpose.js",
+  "type": "module",
+  "dependencies": {
+    "canvas": "^3.2.3",
+    "dotenv": "^16.4.5",
+    "youtube-transcript": "^1.3.1"
+  }
+}
